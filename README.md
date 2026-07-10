@@ -19,7 +19,7 @@ pip install customtkinter keyboard
 Run the script:
 
 ```bash
-python autoWrite.py
+python main.py
 ```
 > **Note:** Because this script uses the `keyboard` library to simulate key presses, you might need to run it as Administrator or with sudo, depending on your operating system.
 
